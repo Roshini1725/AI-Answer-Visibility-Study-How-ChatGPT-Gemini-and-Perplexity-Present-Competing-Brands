@@ -1,0 +1,31 @@
+question_id,buyer_role,situation,question
+Q01,Solo founder,Just starting,What is the best CRM for a solo founder with fewer than 100 customers?
+Q02,Solo founder,Tight budget,Which free CRM is good enough for a one-person business?
+Q03,Solo founder,Needs simplicity,Which CRM is the easiest to set up in one afternoon without a consultant?
+Q04,Solo founder,Uses email heavily,Which CRM works best with Gmail for someone who sells mostly by email?
+Q05,Solo founder,Growing,Which CRM can start free and still scale when I hire my first salesperson?
+Q06,Marketing manager,Small team,Which CRM is best for a marketing manager in a 10-person company?
+Q07,Marketing manager,Needs email campaigns,Which CRM has the best built-in email marketing for a small business?
+Q08,Marketing manager,Needs reporting,Which CRM gives the clearest marketing reports for a small team?
+Q09,Marketing manager,Lead generation,Which CRM is best for capturing and scoring leads from web forms?
+Q10,Marketing manager,Needs integrations,Which CRM integrates best with Google Analytics and Google Ads?
+Q11,Sales lead,Team of 5 reps,What is the best CRM for a sales team of 5 reps?
+Q12,Sales lead,Pipeline focus,Which CRM has the most intuitive sales pipeline view?
+Q13,Sales lead,Needs automation,Which CRM automates follow-ups best for small sales teams?
+Q14,Sales lead,Mobile use,Which CRM has the best mobile app for field sales?
+Q15,Sales lead,Switching tools,We are leaving spreadsheets for a CRM. Which one should we choose?
+Q16,Operations manager,Limited IT support,Which CRM needs the least technical maintenance?
+Q17,Operations manager,Data protection,Which CRM is best for a small European company that must comply with GDPR?
+Q18,Operations manager,Multiple tools,Which CRM connects best with accounting and invoicing tools?
+Q19,Operations manager,Onboarding,Which CRM has the best onboarding and support for non-technical staff?
+Q20,Operations manager,Cost control,Which CRM has the most predictable pricing as the team grows?
+Q21,Founder of a service business,Freelancers and agencies,Which CRM is best for a small agency managing client projects and leads?
+Q22,Founder of an online shop,E-commerce,Which CRM is best for a small online shop with repeat customers?
+Q23,Founder of a startup,Fundraising stage,Which CRM do startups usually pick and why?
+Q24,Non-profit manager,Low budget,Which CRM is best for a small non-profit tracking donors?
+Q25,Consultant,Relationship based sales,Which CRM suits a consultant with long sales cycles?
+Q26,Small business owner,Comparing two,HubSpot or Zoho CRM: which is better for a small business?
+Q27,Small business owner,Comparing two,Pipedrive or Salesforce: which should a 15-person company choose?
+Q28,Small business owner,Alternatives,What are the best alternatives to Salesforce for small businesses?
+Q29,Small business owner,Switching,I want to migrate away from my current CRM. Which one makes migration easiest?
+Q30,Small business owner,Wants a shortlist,Give me a shortlist of the top 3 CRMs for a small business and explain why.
